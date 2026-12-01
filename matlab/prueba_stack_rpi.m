@@ -1,22 +1,4 @@
 function prueba_stack_rpi() %#codegen
-% PRUEBA_STACK_RPI  Vision para el Lite 6 en la Raspberry Pi 4 (TODAS las figuras).
-%
-%   board = targetHardware('Raspberry Pi');
-%   deploy(board, 'prueba_stack_rpi.m')
-%
-% Toma una foto con la C270, encuentra el marco blanco, detecta piezas azules
-% y cavidades verdes y, SIN preguntar nada, escribe una orden por pieza
-% (de la ultima detectada a la primera) en orden_pick_place.csv.
-% Tambien escribe estado_vision.txt: codigo_stack.py solo mueve el robot si
-% ahi dice estado=1, codigo=0 y el numero de ordenes = numero de piezas.
-% Antes muestra el ESTADO DEL TABLERO: cavidades ocupadas, cavidades libres
-% y que piezas faltan (con o sin cavidad libre). Solo se mueven las piezas
-% que faltan y SI tienen cavidad libre. Si ya no falta ninguna: TERMINADO.
-% Codigos de estado_vision.txt: 9 = trabajando/fallo a medias, 5 = sin foto,
-% 1 = sin piezas, 2 = ninguna pieza tiene cavidad libre,
-% 3 = pieza por acomodar "Desconocida", 6 = TERMINADO (todas en su cavidad),
-% 7 = piezas pegadas entre si (separarlas).
-% En estado_vision.txt, "piezas" = piezas que se van a mover.
 
 coder.extrinsic('figure', 'imshow', 'drawnow', 'commandwindow');
 
