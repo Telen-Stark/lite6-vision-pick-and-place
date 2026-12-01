@@ -1,0 +1,2 @@
+estado,codigo,piezas,cavidades,ordenes
+1,0,7,9,7
