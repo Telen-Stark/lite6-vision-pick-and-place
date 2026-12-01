@@ -26,3 +26,5 @@ La **PC se usa para el despliegue y el acceso por SSH**. El intercambio de coord
 3. Ejecuta **python3 ~/Downloads/codigo_stack.py** para revisar el plan antes de habilitar el movimiento. Si el tablero aparece completo, la visión reporta **TERMINADO**. Consulta la [guía de demostración](docs/01_demostracion.md) para la prueba con el robot.
 
 [Solución de problemas](docs/06_problemas.md)
+| Entradas, salidas y pseudocódigo | — | [docs/07_entradas_salidas_pseudocodigo.md](docs/07_entradas_salidas_pseudocodigo.md) |
+| Análisis de complejidad | — | [docs/08_complejidad.md](docs/08_complejidad.md) |
