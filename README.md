@@ -14,10 +14,10 @@ La **PC se usa para el despliegue y el acceso por SSH**. El intercambio de coord
 
 | Apartado | Documentación | Código o datos |
 | --- | --- | --- |
-| Demostración (40 pts) | [Secuencia de prueba y estado del tablero](docs/01_demostracion.md) | [Lista de evidencias](evidencias/README.md) |
-| Visión en Raspberry Pi (20 pts) | [Webcam, deploy y ejecución autónoma](docs/02_vision_raspberry_matlab.md) | [prueba_stack_rpi.m](matlab/prueba_stack_rpi.m) |
-| Control del Lite 6 (20 pts) | [Control en Python desde la Raspberry](docs/03_control_robot_python.md) | [codigo_stack.py](python/codigo_stack.py) |
-| Comunicación de coordenadas (20 pts) | [Formato, estados y validación](docs/04_comunicacion.md) | [CSV de órdenes](ejemplos/orden_pick_place.csv) · [TXT de estado](ejemplos/estado_vision.txt) |
+| Demostración  | [Secuencia de prueba y estado del tablero](docs/01_demostracion.md) | [Lista de evidencias](evidencias/README.md) |
+| Visión en Raspberry Pi| [Webcam, deploy y ejecución autónoma](docs/02_vision_raspberry_matlab.md) | [prueba_stack_rpi.m](matlab/prueba_stack_rpi.m) |
+| Control del Lite 6  | [Control en Python desde la Raspberry](docs/03_control_robot_python.md) | [codigo_stack.py](python/codigo_stack.py) |
+| Comunicación de coordenadas | [Formato, estados y validación](docs/04_comunicacion.md) | [CSV de órdenes](ejemplos/orden_pick_place.csv) · [TXT de estado](ejemplos/estado_vision.txt) |
 
 ## Puesta en marcha
 
