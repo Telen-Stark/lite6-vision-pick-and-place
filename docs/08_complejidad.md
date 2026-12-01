@@ -1,17 +1,5 @@
 # 8. Análisis de complejidad
 
-## Primero: qué significa "complejidad"
-
-La complejidad dice **cómo crece el trabajo del programa cuando crece la entrada**. No mide segundos exactos; mide la "forma" del crecimiento. Se escribe con la notación **O(...)** ("O grande"):
-
-| Notación | Se lee | Ejemplo cotidiano |
-| --- | --- | --- |
-| O(1) | constante | Mirar la primera hoja de un libro: no importa cuántas hojas tenga. |
-| O(n) | lineal | Leer todas las hojas: el doble de hojas, el doble de tiempo. |
-| O(n log n) | casi lineal | Ordenar las hojas por número: un poquito más que lineal. |
-| O(n · m) | producto | Comparar cada alumno con cada salón. |
-
-Las constantes no se escriben: O(3n) se escribe O(n), porque lo que importa es cómo crece.
 
 ## Las entradas que hacen crecer el trabajo
 
