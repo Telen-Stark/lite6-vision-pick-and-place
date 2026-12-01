@@ -25,6 +25,9 @@ La **PC se usa para el despliegue y el acceso por SSH**. El intercambio de coord
 2. Haz el [deploy desde MATLAB](docs/02_vision_raspberry_matlab.md) y ejecuta el archivo **prueba_stack_rpi.elf** en la Raspberry. Cada corrida captura una imagen y genera un plan nuevo.
 3. Ejecuta **python3 ~/Downloads/codigo_stack.py** para revisar el plan antes de habilitar el movimiento. Si el tablero aparece completo, la visión reporta **TERMINADO**. Consulta la [guía de demostración](docs/01_demostracion.md) para la prueba con el robot.
 
-[Solución de problemas](docs/06_problemas.md)
-| Entradas, salidas y pseudocódigo | — | [docs/07_entradas_salidas_pseudocodigo.md](docs/07_entradas_salidas_pseudocodigo.md) |
-| Análisis de complejidad | — | [docs/08_complejidad.md](docs/08_complejidad.md) |
+
+- [Solución de problemas](docs/06_problemas.md)
+  
+- [Entradas, salidas y pseudocódigo](docs/07_entradas_salidas_pseudocodigo.md)
+
+- [Análisis de complejidad](docs/08_complejidad.md)
