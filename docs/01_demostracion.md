@@ -73,20 +73,10 @@ y el Python responde `TERMINADO: todas las piezas ya estan en sus cavidades. No 
 
 **Cómo lo sabe:** una pieza ya colocada queda **rodeada de negro** (las paredes de su cavidad); una pieza sobre la mesa queda rodeada de madera. En las pruebas, las piezas sobre la madera tuvieron de 0 a 3% de negro alrededor y las colocadas de 78 a 100% (el límite es 50%). Ver [docs/02](02_vision_raspberry_matlab.md#paso-7-estado-del-tablero).
 
-## Evidencias
+## Video de la demostración
 
-Guardar en `evidencias/`:
+La única evidencia es [`video_stack.mp4`](../evidencias/video_stack.mp4). El video reúne las tres partes de la prueba en una sola grabación:
 
-| Archivo | Contenido |
-| --- | --- |
-| `video_identificacion.mp4` | Parte A: la terminal con el estado del tablero y el plan. |
-| `video_stack.mp4` | Parte B completa, del comando al Home final. |
-| `video_terminado.mp4` | Parte C: el mensaje TERMINADO en la terminal. |
-| `deteccion_camara.png` | Imagen que guarda la Raspberry con lo que detectó (`~/deteccion_camara.ppm`). |
-| `terminal_stack.txt` | Copia del texto de la terminal de una corrida completa. |
-
-Para traer la imagen de la detección a la PC (desde la terminal de la PC):
-
-```bash
-scp karen_urquidez@10.50.126.3:~/deteccion_camara.ppm .
-```
+1. Identificación de las piezas y revisión del plan en la terminal.
+2. Ejecución del acomodo en pila con el Lite 6.
+3. Verificación final del tablero y mensaje **TERMINADO** en la terminal.
